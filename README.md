@@ -8,5 +8,5 @@ Agenda personal instalable (PWA) en celular y compu. Los datos viven en Supabase
 - `supabase/01_setup.sql`: tablas, seguridad (RLS), tiempo real y la limpieza diaria.
 - `supabase/02_importar_datos.sql`: los datos de la agenda vieja.
 
-Publicada con GitHub Pages: cada `git push` a `main` actualiza la app.
+Publicada en Render (sitio estático): https://agenda-boie.onrender.com — cada `git push` a `main` actualiza la app.
 Los backups diarios están en el repo privado `agenda-backups`.
