@@ -1,6 +1,6 @@
 // Service worker: permite instalar la agenda y abrirla aunque no haya señal.
 // Los datos siempre se piden a Supabase (nunca se cachean acá).
-const CACHE = 'agenda-v1';
+const CACHE = 'agenda-v2';
 const SHELL = ['./', 'index.html', 'config.js', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 
